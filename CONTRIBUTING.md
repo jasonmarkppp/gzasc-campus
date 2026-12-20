@@ -2,6 +2,16 @@
 
 欢迎提交 Pull Request（PR）。如果你第一次参与，可以先改一个同学们常用的地名别称。没有模型包也能运行搜索、存档、夺旗和单车的基础测试。
 
+## 用网页修改文档
+
+只想改错字或补充玩法说明？登录 GitHub 后，在浏览器里就能完成，无需安装 Node.js 或下载模型包。
+
+1. 打开要修改的文件（例如 [玩法与操作](docs/PLAY.md)），点击铅笔图标。如果出现 **Fork this repository**，点击它，在自己账号下创建副本。
+2. 编辑后点 **Preview** 检查排版，再点 **Commit changes...**，写明改动并按提示提交到新分支。
+3. 在比较页面确认目标是 `jasonmarkppp/gzasc-campus` 的 `main` 分支，检查差异后点 **Create pull request**，填好说明再确认提交。
+
+如果维护者建议修改，继续在自己副本的同一分支上提交，原 PR 就会自动更新。
+
 ## 第一次提交
 
 1. [Fork 仓库](https://github.com/jasonmarkppp/gzasc-campus/fork)，把下面的 `YOUR_USERNAME` 换成你的 GitHub 用户名。
