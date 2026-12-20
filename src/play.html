@@ -1,0 +1,28 @@
+<div id="groundLabels"></div>
+<div id="playBoard" hidden>
+ <div class="clockRow">
+   <span id="miniActivity"></span><b id="miniClock"></b>
+ </div>
+ <div id="timeBar"><i></i></div>
+ <div id="raceScore"><strong id="riderTask"></strong><span id="riderDist"></span><svg id="riderArrow" viewBox="0 0 24 24"><path d="M12 3 4 21l8-4 8 4Z"/></svg></div>
+ <div id="objectiveText"></div>
+ <div id="progressSteps"></div>
+ <div id="challengeActions">
+    <button id="guideTo"><svg><use href="#s-walk"/></svg><span>沿线走</span><kbd>Q</kbd></button>
+    <button id="hopTo"><svg><use href="#s-pin"/></svg>直达</button>
+ </div>
+ <div id="zonePanel">
+    <div class="scores"><span>我方 <b id="teamPoints">0</b></span><span><span id="otherSide">电脑</span> <b id="cpuPoints">0</b></span></div>
+    <div id="flagList" role="group" aria-label="选择要争夺的旗帜">
+     <button data-zone="0">A</button><button data-zone="1">B</button><button data-zone="2">C</button>
+    </div>
+ </div>
+</div>
+<div id="missionCue" role="status" hidden></div>
+<div id="interact" hidden>
+ <button id="useTarget"><kbd>E</kbd><span></span></button>
+</div>
+<div id="soloGuide" hidden></div>
+<button id="rush" hidden><svg><use href="#solo-sprint"/></svg><b>冲刺</b><kbd>空格</kbd></button>
+<button id="bell" hidden aria-label="单车铃"><svg><use href="#solo-bike"/></svg>响铃</button>
+<div id="fieldNotice" hidden></div>

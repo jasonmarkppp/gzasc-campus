@@ -1,0 +1,34 @@
+# Downloaded inputs, local builds and archives
+/assets/
+/site/
+/dist/
+/manifest.json
+/node_modules/
+/.netlify/
+/.cache/
+*.part
+*.zip
+*.bin
+*.glb
+*.gltf
+*.blend*
+*.mp4
+*.m4a
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.hdr
+*.log
+
+# Machine settings and credentials
+.env*
+.npmrc
+*.key
+*.pem
+*.pfx
+*.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

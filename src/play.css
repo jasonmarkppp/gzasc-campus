@@ -1,0 +1,160 @@
+/* Play retains the original rendering, pointer lock and atlas controls. */
+body.onFoot:not(.viewStrip) .shell{grid-template-rows:0 minmax(0,1fr) 0 0;overflow:clip}
+body.onFoot:not(.viewStrip) :is(.shell>header,.shell>.bar,.shell>nav){min-height:0;height:0;border:0;margin:0}
+body.onFoot #liveActions{max-width:calc(100% - 96px)}
+body.onFoot:not(.viewStrip) :is(.shell>header,.shell>.bar,.shell>nav){visibility:hidden!important;padding:0;overflow:hidden}
+body.inSpace.onFoot #chosen,body.onFoot #nudge,body.onFoot #heading,
+body.onFoot[data-activity] :is(#objective,#lockHelp,#lookHint,#checkIn,#homeGame,#findLive,#walkToggle),
+body[data-activity] #gameMenu :is(.tourHeader,#tourStops,#routeHelp),
+body:is([data-activity=ride],[data-activity=flags]) :is(#bikeGame,#touchActions,#keyList,#mobileKeys,#capture,#stride),
+body.onFoot.riding #touchActions,body.inSpace:not(.onFoot) #bikeGame,body.inSpace:not(.onFoot) #homeGame,
+body.scored #walkMode{display:none!important}
+body.onFoot #liveActions{gap:0;font-size:clamp(12px,1.03vw,16px)}
+body.onFoot #liveActions button{height:3.05em;min-width:2.95em}
+body.onFoot #liveActions svg{height:1.34em;width:1.34em}
+body.onFoot.fpsPlay:not([data-activity]) #heading{display:flex}
+body.onFoot #liveActions #homeGame svg{color:var(--leaf)}
+#gameMenu .pauseMain{display:grid;grid-template-columns:1fr 1fr}
+#gameMenu .pauseMain button{justify-content:center;min-height:39px}
+#gameMenu .pauseMain button:first-child{background:var(--leaf);color:var(--pine)}
+body[data-activity] #gameMenu .pauseMain{grid-template-columns:1fr 1fr 1fr}
+#gameMenu #pausedActivity{padding:.92em 0;border-block:1px solid #b2f5dc48}
+#pausedActivity strong{font-size:1em;line-height:1.7}
+#gameMenu #pausedActivity p{margin-top:.4em}
+#gameMenu #rideTip{color:var(--leaf);margin-top:1em}
+#groundLabels{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.worldLabel{position:absolute;transform:translate(-50%,-100%);font-size:clamp(12px,1.11vw,18px);background:var(--badge,#b1fddd);color:#052423;border-radius:.42em;padding:.39em .72em;box-shadow:0 2px 10px #0a262854;line-height:1.28;font-weight:660;white-space:nowrap;text-align:center}
+.worldLabel:after{content:'';border:.44em solid transparent;border-top:.5em solid var(--badge,#b1fddd);position:absolute;top:99%;left:50%;transform:translateX(-50%)}
+[data-team=green]{--badge:#92ffd8}
+[data-team=orange]{--badge:#ffa38b}
+[data-team=neutral]{--badge:#ffe29a}
+#playBoard,#missionCue,#useTarget,#soloGuide,#rush,#bell,#fieldNotice{position:absolute;z-index:2;font-size:clamp(13px,1.02vw,18px);line-height:1.42;color:#f4fffc;border:var(--rim);background:var(--panel);border-radius:12px;box-shadow:0 .4em 1.6em #051e2440;backdrop-filter:blur(13px)}
+#playBoard{top:calc(4.2em + 17px);left:16px;width:18.2em;padding:.94em 1.04em;font-variant-numeric:tabular-nums;letter-spacing:.018em;text-align:left}
+.fpsPlay #playBoard{top:18px}
+#miniActivity{font-weight:650;color:var(--leaf);font-size:1em}
+.clockRow,#raceScore,#challengeActions,.scores,#flagList,#guideTo,#hopTo,#progressSteps{display:flex;align-items:center}
+.clockRow,.scores{justify-content:space-between}
+#miniClock{font-weight:700;font-size:1.37em;line-height:1.2;letter-spacing:.05em}
+#timeBar{height:4px;background:#ffffff38;border-radius:3px;margin:.59em 0 .7em;overflow:hidden}
+#timeBar i{transition:none}
+.hurry #timeBar i{background:var(--coral)}
+.hurry #miniClock{color:#ffa697}
+#raceScore{gap:.42em;margin-top:.56em}
+#riderTask{font-size:1.24em}
+#riderDist{margin-left:auto;font-size:.97em}
+#riderArrow{fill:var(--leaf);stroke:none;width:1.35em;height:1.35em}
+#objectiveText{margin:.38em 0 .14em;color:#d1e3e1;font-size:.93em}
+#progressSteps{gap:.36em;margin:.76em 0 .24em}
+#progressSteps i{height:3px;background:#b6fff03d;flex:1;border-radius:3px}
+#progressSteps i[data-state=next]{background:var(--gold)}
+#progressSteps i[data-state=done]{background:var(--leaf)}
+#challengeActions{gap:.55em;justify-content:space-between}
+#challengeActions:has(#guideTo:not([hidden])){border-top:1px solid #defff231;margin-top:.87em;padding-top:.63em}
+#challengeActions button{font-size:1em;font-weight:560;color:var(--leaf);gap:.41em;min-height:2.1em}
+#guideTo{flex:1;justify-content:flex-start}
+#challengeActions #guideTo[aria-pressed=true]{color:var(--gold)}
+#challengeActions #hopTo{border:1px solid #a2fad570;background:#abf5d714;border-radius:7px;padding:.4em .61em;color:#d2ffed}
+#challengeActions svg{height:1.26em;width:1.26em}
+#challengeActions kbd{font-size:.83em;padding:.23em;line-height:1.1}
+.scores{font-size:1em;color:var(--leaf);margin:.52em 0}
+.scores b{font-size:1.28em;padding-left:.1em}
+.scores span+span{color:var(--coral)}
+#flagList{gap:.45em}
+#flagList button{padding:.52em .2em;min-height:42px;color:var(--badge);font-size:1.09em;font-weight:700;flex:1;border:1px solid var(--badge);border-radius:7px;background:linear-gradient(to right,var(--fill) 0 var(--pct),#ffffff08 var(--pct))}
+#flagList button[aria-pressed=true]{outline:2px solid white;outline-offset:1px}
+#flagList button:hover{background-color:#ffffff2d}
+#missionCue,#useTarget,#fieldNotice{left:50%;bottom:5%;transform:translateX(-50%);padding:.76em 1.27em;white-space:nowrap;max-width:94%;font-weight:550}
+#missionCue{bottom:max(calc(5% + 62px),14%);text-align:center;white-space:normal;min-width:min(15em,65vw);pointer-events:none}
+#fieldNotice{bottom:10em;max-width:88vw}
+#useTarget{pointer-events:auto;background:var(--leaf);color:var(--pine);font-size:clamp(15px,1.23vw,21px);font-weight:650;min-height:47px;z-index:5}
+#useTarget kbd{color:var(--pine);background:#0b332219;border-color:#0b332253}
+#soloGuide{top:41%;left:50%;transform:translate(-50%,-50%);background:none;backdrop-filter:none;box-shadow:none;color:white;text-shadow:0 .05em .35em #0d2127b3;border:0;font-size:clamp(68px,9vw,134px);font-weight:780}
+#missionCue[data-ok="1"]{color:var(--leaf)}
+#rush,#bell{bottom:max(20px,3.2%);right:max(20px,2.8%);padding:.88em 1.3em;display:flex;gap:.6em;border:1px solid #d8ffe9a1;color:#0c2a2c;background:var(--leaf)}
+#rush.charging{background:linear-gradient(to right,#397361 var(--amount),#102929ec var(--amount));color:#e2fff1}
+#rush svg,#bell svg{height:1.4em;width:1.4em}
+#rush kbd{font-size:.83em;color:inherit;background:#132f3212;border-color:#0a352965}
+#bell{display:none}
+.boosting #gameShade{box-shadow:inset 0 0 7vw #50ffdb47}
+body[data-activity] #walkEdge{display:none}
+body:is(.riding,[data-activity]) #lookHint{display:none}
+#frameMeter{bottom:92px}
+body[data-activity] #frameMeter{left:14px;right:auto;top:auto;bottom:16px}
+@media(max-width:1080px){
+ body.onFoot #liveActions #homeGame span{display:none}
+ #playBoard{width:17em}
+}
+@media(max-width:820px){
+ body.onFoot #liveActions #bikeGame span{display:none}
+ #playBoard{font-size:12.5px;top:57px;left:10px}
+ body.onFoot #liveActions button{height:3.05em;padding-inline:.65em}
+}
+@media(pointer:coarse){
+ #rush,#bell{bottom:28px;right:18px;height:clamp(64px,15vw,82px);width:clamp(64px,15vw,82px);border-radius:50%;flex-direction:column;gap:.22em;padding:.2em}
+ #bell{display:flex;background:#112a29ba;color:#f2ffff}
+ #rush kbd,#guideTo kbd,#useTarget kbd{display:none}
+ #useTarget{bottom:clamp(116px,23vw,170px)}
+ #missionCue{bottom:calc(clamp(116px,23vw,170px) + 58px)}
+ #playBoard{top:4.4em}
+ #frameMeter,body[data-activity] #frameMeter{left:50%;right:auto;top:14px;bottom:auto;transform:translateX(-50%)}
+ #checkIn{min-height:42px}
+ .worldLabel{font-size:12px}
+ body.thirdPerson #prompts{bottom:calc(clamp(92px,26vw,140px) + 25px)}
+ body[data-activity] #playBoard{top:66px}
+ #challengeActions button{min-height:36px}
+}
+@media(max-width:640px){
+ #playBoard{width:16em;padding:.82em .94em;top:58px;font-size:12px}
+ #miniClock{font-size:1.18em}
+ #riderTask{font-size:1.11em}
+ #riderDist{font-size:.96em}
+ #flagList button{min-height:40px}
+ #homeGame span,#bikeGame span{display:none}
+ body.onFoot #liveActions button{padding-inline:.51em;min-width:2.72em}
+ body.onFoot #liveActions #pauseGame{padding-inline:.6em}
+ body.onFoot #walkMap:not([aria-expanded=true]){top:9px;right:9px}
+ body.onFoot #walkMap:not([aria-expanded=true]) canvas{width:76px}
+ body.onFoot #walkMap[aria-expanded=true]{z-index:6}
+ body.thirdPerson #prompts{max-width:72%}
+ #fieldNotice{font-size:11.5px;top:46%;bottom:auto}
+ body[data-activity] #playBoard{top:57px}
+ #frameMeter,body[data-activity] #frameMeter{display:none}
+}
+@media(pointer:coarse) and (max-height:490px){
+ #playBoard{font-size:11.5px;padding:.61em .8em;width:16em;top:61px!important}
+ #raceScore,#progressSteps{margin-top:.29em}
+ #challengeActions:has(#guideTo:not([hidden])){margin-top:.39em;padding-top:.2em}
+ #timeBar{margin:.43em 0}
+ #missionCue{bottom:73px;max-width:46%;white-space:normal;font-size:12px}
+ #fieldNotice{bottom:70px}
+ body.thirdPerson #prompts,#useTarget{bottom:12px}
+ #rush,#bell{bottom:19px}
+ #flagList button{min-height:37px}
+}
+@media(max-width:380px){
+ body.onFoot #liveActions #capture{display:none}
+ #playBoard{font-size:11.5px}
+}
+@media(max-width:680px) and (min-height:520px){
+ body.onFoot #liveActions #walkToggle{display:none}
+ #useTarget{bottom:145px}
+ #missionCue{bottom:205px;min-width:0;width:max-content}
+}
+@media(max-width:360px){
+ .briefActions #saveScore svg{display:none}
+ #gameMenu .pauseMain button{padding-inline:.22em}
+}
+@media(orientation:landscape) and (max-height:440px) and (min-width:530px){
+ #playBoard{top:56px;font-size:11px;width:16.3em}
+ #missionCue{bottom:79px;min-width:0;max-width:49vw;width:max-content}
+ #fieldNotice{bottom:77px}
+}
+body.onFoot[data-activity=flags] .scores span span{color:inherit}
+#riderArrow[hidden]{display:none!important}
+#fieldNotice{pointer-events:none}
+@media(max-width:450px){#fieldNotice{font-size:11px;white-space:normal;text-align:center;width:max-content}}
+@media(max-height:450px) and (pointer:coarse){body.onFoot #liveActions{top:10px;left:10px}body.onFoot[data-activity] #playBoard{top:53px!important;left:10px}}
+body[data-activity=welcome] #gameMenu #keyList{display:none}
+body[data-activity=welcome] #gameMenu #rideTip{display:none}
+#gameMenu .pauseMain #retrySolo{white-space:nowrap}
+@media(max-width:385px){#gameMenu .pauseMain #retrySolo svg{display:none}}

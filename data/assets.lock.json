@@ -1,0 +1,505 @@
+{
+  "art": "static/arrival-71d280eeede9d094.webp",
+  "cover": "static/entrance-1b29745372e1913d.webp",
+  "video": "static/tour-2e214907d50183a2.mp4",
+  "map": "static/minimap-3614035ce461cf33.webp",
+  "model": {
+    "input": "9bcc28f189dcab4b453ada121641679d27c9d0b658b33b899ff4c632b027070e",
+    "bytes": 101568564,
+    "compressed": 37670071,
+    "sha": "5dfa30c6ae7fedffb9ff2122116f6f87c19fe82876c376c9588be7e66d8a086a",
+    "gzipSha": "f7286fb66983b65d47938391e99c0b2598d56867d12cb18be7cfd89655d6619c",
+    "bitIdenticalViews": 3889,
+    "meshCount": 181,
+    "cameras": 26,
+    "instances": 62040
+  },
+  "manifest": {
+    "compressed-model": [
+      {
+        "url": "static/compressed-model-00-3a5a0f8cf9171eaf.bin",
+        "size": 3950000,
+        "hash": "3a5a0f8cf9171eaf"
+      },
+      {
+        "url": "static/compressed-model-01-8a66bf903e1246a6.bin",
+        "size": 3950000,
+        "hash": "8a66bf903e1246a6"
+      },
+      {
+        "url": "static/compressed-model-02-ad31aea49d921198.bin",
+        "size": 3950000,
+        "hash": "ad31aea49d921198"
+      },
+      {
+        "url": "static/compressed-model-03-b38bcc285e81c8ad.bin",
+        "size": 3950000,
+        "hash": "b38bcc285e81c8ad"
+      },
+      {
+        "url": "static/compressed-model-04-b356ee5fb9150262.bin",
+        "size": 3950000,
+        "hash": "b356ee5fb9150262"
+      },
+      {
+        "url": "static/compressed-model-05-08c5613c84a19054.bin",
+        "size": 3950000,
+        "hash": "08c5613c84a19054"
+      },
+      {
+        "url": "static/compressed-model-06-be8d197a1abd8507.bin",
+        "size": 3950000,
+        "hash": "be8d197a1abd8507"
+      },
+      {
+        "url": "static/compressed-model-07-8d4ff77248b8f523.bin",
+        "size": 3950000,
+        "hash": "8d4ff77248b8f523"
+      },
+      {
+        "url": "static/compressed-model-08-8a1292c8215bf817.bin",
+        "size": 3950000,
+        "hash": "8a1292c8215bf817"
+      },
+      {
+        "url": "static/compressed-model-09-f218d691ece408e9.bin",
+        "size": 2120071,
+        "hash": "f218d691ece408e9"
+      }
+    ],
+    "daylight": [
+      {
+        "url": "static/daylight-00-fc0f2c72e3ac260e.bin",
+        "size": 3950000,
+        "hash": "fc0f2c72e3ac260e"
+      },
+      {
+        "url": "static/daylight-01-24e5b628dad26474.bin",
+        "size": 1452834,
+        "hash": "24e5b628dad26474"
+      }
+    ],
+    "cameraMask": [
+      {
+        "url": "static/cameraMask-00-09b8c2eff6b5f59f.bin",
+        "size": 711414,
+        "hash": "09b8c2eff6b5f59f"
+      }
+    ],
+    "studentModel": [
+      {
+        "url": "static/studentModel-00-51fc4103fd4cc98c.bin",
+        "size": 558365,
+        "hash": "51fc4103fd4cc98c"
+      }
+    ],
+    "walking-height": [
+      {
+        "url": "static/walking-height-00-11c5033dc403f475.bin",
+        "size": 897684,
+        "hash": "11c5033dc403f475"
+      }
+    ],
+    "floorTypes": [
+      {
+        "url": "static/floorTypes-00-21e8f2859464ee1d.bin",
+        "size": 329219,
+        "hash": "21e8f2859464ee1d"
+      }
+    ],
+    "pathData": [
+      {
+        "url": "static/pathData-00-4fc4f03412800d15.bin",
+        "size": 379872,
+        "hash": "4fc4f03412800d15"
+      }
+    ],
+    "localLight": [
+      {
+        "url": "static/localLight-00-65f6dea3236c4d04.bin",
+        "size": 3905801,
+        "hash": "65f6dea3236c4d04"
+      }
+    ],
+    "branchData": [
+      {
+        "url": "static/branchData-00-f04e2ef73e1fda95.bin",
+        "size": 3950000,
+        "hash": "f04e2ef73e1fda95"
+      },
+      {
+        "url": "static/branchData-01-55676229ca4922da.bin",
+        "size": 3950000,
+        "hash": "55676229ca4922da"
+      },
+      {
+        "url": "static/branchData-02-2f9f17ccdfb5e59c.bin",
+        "size": 3754667,
+        "hash": "2f9f17ccdfb5e59c"
+      }
+    ],
+    "asphaltNormal": [
+      {
+        "url": "static/asphaltNormal-00-f599e44a29ec8207.bin",
+        "size": 2394268,
+        "hash": "f599e44a29ec8207"
+      }
+    ],
+    "asphaltRough": [
+      {
+        "url": "static/asphaltRough-00-d17d1d0902fa0674.bin",
+        "size": 1103857,
+        "hash": "d17d1d0902fa0674"
+      }
+    ],
+    "grassNormal": [
+      {
+        "url": "static/grassNormal-00-5909513a7c76b97d.bin",
+        "size": 3950000,
+        "hash": "5909513a7c76b97d"
+      },
+      {
+        "url": "static/grassNormal-01-57e11937f38f5209.bin",
+        "size": 543970,
+        "hash": "57e11937f38f5209"
+      }
+    ],
+    "paverNormal": [
+      {
+        "url": "static/paverNormal-00-8b8320cc655f4ab5.bin",
+        "size": 1966880,
+        "hash": "8b8320cc655f4ab5"
+      }
+    ]
+  },
+  "files": {
+    "static/compressed-model-00-3a5a0f8cf9171eaf.bin": {
+      "size": 3950000,
+      "hash": "3a5a0f8cf9171eaf1412db7dbddc19855fc52dab3df5efb7e93a6204d0de2ae7"
+    },
+    "static/compressed-model-01-8a66bf903e1246a6.bin": {
+      "size": 3950000,
+      "hash": "8a66bf903e1246a627d4254c172c777befe1eb75bb757d22d1768211feb41c86"
+    },
+    "static/compressed-model-02-ad31aea49d921198.bin": {
+      "size": 3950000,
+      "hash": "ad31aea49d92119805dffcbd5b9a63b7907ad57e84191c9d078510830bc02ede"
+    },
+    "static/compressed-model-03-b38bcc285e81c8ad.bin": {
+      "size": 3950000,
+      "hash": "b38bcc285e81c8ada8513bfa3b38b67360336fceb818e4153651687d6936b1ba"
+    },
+    "static/compressed-model-04-b356ee5fb9150262.bin": {
+      "size": 3950000,
+      "hash": "b356ee5fb9150262947dc5af258ef285f7de9e5ed7c271758ac777aade62725f"
+    },
+    "static/compressed-model-05-08c5613c84a19054.bin": {
+      "size": 3950000,
+      "hash": "08c5613c84a190548d94acb758d4ddf706b8f7c2b00ebe81c3fccfc3199ff700"
+    },
+    "static/compressed-model-06-be8d197a1abd8507.bin": {
+      "size": 3950000,
+      "hash": "be8d197a1abd850719ae3d44bf5c7d10fbfdd9a0a4c7a9f01d9b7cded8106b42"
+    },
+    "static/compressed-model-07-8d4ff77248b8f523.bin": {
+      "size": 3950000,
+      "hash": "8d4ff77248b8f523bbba76c6e08d0f547482467b97bb9baf0982990c26a5bae9"
+    },
+    "static/compressed-model-08-8a1292c8215bf817.bin": {
+      "size": 3950000,
+      "hash": "8a1292c8215bf81732a52ce75bd8908e41f8475799bb6c2044e42fe098f37228"
+    },
+    "static/compressed-model-09-f218d691ece408e9.bin": {
+      "size": 2120071,
+      "hash": "f218d691ece408e99c5e41b0d5863954c9d2df8e03a47425c7d4ded5a98a746e"
+    },
+    "static/daylight-00-fc0f2c72e3ac260e.bin": {
+      "size": 3950000,
+      "hash": "fc0f2c72e3ac260ef4c49c799aebbfe5ec2c3dd728e3a7e62d7e504d2d27605e"
+    },
+    "static/daylight-01-24e5b628dad26474.bin": {
+      "size": 1452834,
+      "hash": "24e5b628dad26474901e511bcdfff1c7a38cb24bda663318bee6291067f224fe"
+    },
+    "static/cameraMask-00-09b8c2eff6b5f59f.bin": {
+      "size": 711414,
+      "hash": "09b8c2eff6b5f59fde9b481901a3307e61091a2023ccc95603f6ca13e1cc0e5c"
+    },
+    "static/studentModel-00-51fc4103fd4cc98c.bin": {
+      "size": 558365,
+      "hash": "51fc4103fd4cc98c3b66b9c4cf78b0792edff9229030956c3b71eaf55b0a3e58"
+    },
+    "static/walking-height-00-11c5033dc403f475.bin": {
+      "size": 897684,
+      "hash": "11c5033dc403f4758c9079e6183e311ff130817044a78a0e4f2256294e30d34d"
+    },
+    "static/floorTypes-00-21e8f2859464ee1d.bin": {
+      "size": 329219,
+      "hash": "21e8f2859464ee1d435524401a040b76ed9f5c86668c594578cf767ecda2f9f1"
+    },
+    "static/pathData-00-4fc4f03412800d15.bin": {
+      "size": 379872,
+      "hash": "4fc4f03412800d152ff67429d5e59077fb57865fcf97284ac4b8ab63afcba932"
+    },
+    "static/localLight-00-65f6dea3236c4d04.bin": {
+      "size": 3905801,
+      "hash": "65f6dea3236c4d04530bcc96156b6d824c17a68d10d96df5da51a7db9d6127c9"
+    },
+    "static/branchData-00-f04e2ef73e1fda95.bin": {
+      "size": 3950000,
+      "hash": "f04e2ef73e1fda953de918b7b7ec5ad516cef89404e5e259a79a532e593589dd"
+    },
+    "static/branchData-01-55676229ca4922da.bin": {
+      "size": 3950000,
+      "hash": "55676229ca4922da049a09f35f518f34ca7da581796ddd9f9da85a830541d4d2"
+    },
+    "static/branchData-02-2f9f17ccdfb5e59c.bin": {
+      "size": 3754667,
+      "hash": "2f9f17ccdfb5e59ce273eada953666b3d8aed5900cb4172d19e5e9cf5f0b4427"
+    },
+    "static/asphaltNormal-00-f599e44a29ec8207.bin": {
+      "size": 2394268,
+      "hash": "f599e44a29ec8207c5dd8a8266a3730c01c9cebcd015ae5f2ac9344e31c94fc0"
+    },
+    "static/asphaltRough-00-d17d1d0902fa0674.bin": {
+      "size": 1103857,
+      "hash": "d17d1d0902fa0674ef13ef1f183073692483e17545d3dbc03b2a2fd536b1f15c"
+    },
+    "static/grassNormal-00-5909513a7c76b97d.bin": {
+      "size": 3950000,
+      "hash": "5909513a7c76b97d18d5f8e596adea7077eb06ae6083e2a3e453a058cdb38d44"
+    },
+    "static/grassNormal-01-57e11937f38f5209.bin": {
+      "size": 543970,
+      "hash": "57e11937f38f520987668f5a3a2e3e1a2ecc1d97b0423f08849bcc5db14aa976"
+    },
+    "static/paverNormal-00-8b8320cc655f4ab5.bin": {
+      "size": 1966880,
+      "hash": "8b8320cc655f4ab5d7d608c529564719818975005b9a9084fe119635fdcc7a7d"
+    },
+    "static/view-01-ebaa9467db833c0f.jpg": {
+      "size": 6034437,
+      "hash": "ebaa9467db833c0fa171919632dad95132c8ccb2f8215a2acd50e7f4bdb61a38"
+    },
+    "static/view-01-thumb-c10dcebc235d9437.jpg": {
+      "size": 37350,
+      "hash": "c10dcebc235d943768642acc71a9872c1171b089f4c48ff13cdb3252286823a1"
+    },
+    "static/view-02-6b18dfee00455651.jpg": {
+      "size": 6618486,
+      "hash": "6b18dfee00455651bfa1b414f4b462e9e3c752736d27faea4050a4a97bfe3acd"
+    },
+    "static/view-02-thumb-c495c0e050742fe2.jpg": {
+      "size": 33984,
+      "hash": "c495c0e050742fe2a709f992fb116d2239c574880e6fbf36f4479f568cc19bc5"
+    },
+    "static/view-03-b54c441632d604aa.jpg": {
+      "size": 5925629,
+      "hash": "b54c441632d604aa37d8e5ed79d69102bba61bbea00065c144a492e6e79811e9"
+    },
+    "static/view-03-thumb-b510ce473f2dd0c1.jpg": {
+      "size": 34273,
+      "hash": "b510ce473f2dd0c1ef2980ba7a8aeb28caebe9357db51d6e325d29715d7b5e0f"
+    },
+    "static/minimap-3614035ce461cf33.webp": {
+      "size": 504944,
+      "hash": "3614035ce461cf33afbaeb9df48ae008f84c3868a23819a6d0954760c7b1681b"
+    },
+    "static/view-04-33ee92255d6e3348.jpg": {
+      "size": 5775996,
+      "hash": "33ee92255d6e3348db4154f1421869e54a8eac249f7b2c8c98ee5ad4d16c8efc"
+    },
+    "static/view-04-thumb-8f8b4e7ef9a17a49.jpg": {
+      "size": 36845,
+      "hash": "8f8b4e7ef9a17a4951bdad1d6c68df543458bfdce9051a5b5662d12c66e4b9a7"
+    },
+    "static/view-05-81ae5cc3f03c8712.jpg": {
+      "size": 3427562,
+      "hash": "81ae5cc3f03c87123b2ab1081ee7d43a741b5aba9a2bf1556b25a823f3f0920f"
+    },
+    "static/view-05-thumb-e841e8cf44d6e2fd.jpg": {
+      "size": 24650,
+      "hash": "e841e8cf44d6e2fde879344b3bba24e5ae0d27f322381a8ae8b661b5ff74c7e8"
+    },
+    "static/entrance-1b29745372e1913d.webp": {
+      "size": 147520,
+      "hash": "1b29745372e1913d63f3c66f5485b211b3d115f9f8d53258cb91fe282070853d"
+    },
+    "static/view-06-bd8b2a5075964954.jpg": {
+      "size": 5011889,
+      "hash": "bd8b2a5075964954d3f1d170854df1d35e6a7fbbc7c118eba462b205aa95bb5b"
+    },
+    "static/view-06-thumb-71ccdfb07eac8894.jpg": {
+      "size": 34196,
+      "hash": "71ccdfb07eac8894c1986d13a96daaa6b61ed122e8a945598dae40de7c15a6b0"
+    },
+    "static/view-07-1e9de244dd87548c.jpg": {
+      "size": 3827782,
+      "hash": "1e9de244dd87548c121a173d51f9f26fb4280ddc9bd7945951170bc09dc6d923"
+    },
+    "static/view-07-thumb-43f389e85058805e.jpg": {
+      "size": 31752,
+      "hash": "43f389e85058805e4b84913f0b36e6bd0b901e4f403c6c99f49ce9d49c5241a3"
+    },
+    "static/view-08-7a72aca519772333.jpg": {
+      "size": 5286869,
+      "hash": "7a72aca519772333bddbac529ab8923bcdabb936defb1e9383d5975613e658b4"
+    },
+    "static/view-08-thumb-d8d21e4221980adc.jpg": {
+      "size": 32350,
+      "hash": "d8d21e4221980adc4932a8b98e5fb6e75fbe771a925da0c1a6c120549c722ffe"
+    },
+    "static/view-09-29b2562da373325a.jpg": {
+      "size": 5564924,
+      "hash": "29b2562da373325a5223904c93107e32337b1de964e3591ad4e24c7ed9f725ac"
+    },
+    "static/view-09-thumb-b6b42641c17d9af0.jpg": {
+      "size": 36033,
+      "hash": "b6b42641c17d9af0671fd8147655bdc763761aea82e9da8346fc9b2103c771d0"
+    },
+    "static/view-10-f54e6d97952cd064.jpg": {
+      "size": 5643322,
+      "hash": "f54e6d97952cd0644f8ae7cb051b49845063f10cb432b144a9f9cae4d8eca585"
+    },
+    "static/view-10-thumb-6fa6ae0612797492.jpg": {
+      "size": 37803,
+      "hash": "6fa6ae061279749205a15458abec66b034c81f45b29030675ed85391640d66da"
+    },
+    "static/view-11-24331bccb1bf6234.jpg": {
+      "size": 5807504,
+      "hash": "24331bccb1bf623474c9a86d4800b066b5847aa5153843285dcf1d592b970fdb"
+    },
+    "static/view-11-thumb-522c4a8f2c65acf5.jpg": {
+      "size": 39324,
+      "hash": "522c4a8f2c65acf51d3511a68baa416e0ded8dc9e2b22abe827f283a75ec8130"
+    },
+    "static/view-12-e58a80812a580eab.jpg": {
+      "size": 5062910,
+      "hash": "e58a80812a580eab178edf59bd68522233560547c7972b66f9172b8c439c08c8"
+    },
+    "static/view-12-thumb-6109b8a822055b42.jpg": {
+      "size": 36297,
+      "hash": "6109b8a822055b42d568c9dc0aece24b9b4a907461dcfee52213e8d2fefab239"
+    },
+    "static/view-13-ffb6e2645dd5268a.jpg": {
+      "size": 5082843,
+      "hash": "ffb6e2645dd5268a78ab61272f842ab277eb9d9ac1f9353bd83bf03f90ae93fd"
+    },
+    "static/view-13-thumb-fa437f524898b2cb.jpg": {
+      "size": 33581,
+      "hash": "fa437f524898b2cb740fa38cb737899133311622e287dd03216ac2b42074b43f"
+    },
+    "static/view-14-61212496999ccff8.jpg": {
+      "size": 6263838,
+      "hash": "61212496999ccff859d98fe0de605b701b22ff27cdecdec850540cfb2c2ba92b"
+    },
+    "static/view-14-thumb-ad2c1203bd8bb8f0.jpg": {
+      "size": 37988,
+      "hash": "ad2c1203bd8bb8f014f7227b58635f78be4fa56b3f925939c2e9dc9426ce2d7f"
+    },
+    "static/view-15-34eff3aec909138b.jpg": {
+      "size": 6711595,
+      "hash": "34eff3aec909138b10b7b2df82b6dff48a1c9f5c9e1977850d5328997897eb94"
+    },
+    "static/view-15-thumb-38f7cad0870fb573.jpg": {
+      "size": 34601,
+      "hash": "38f7cad0870fb573d1a6937c269a03561fa6ba84f4e9082f45bf8416af8573de"
+    },
+    "static/view-16-f1c51664f9ceb532.jpg": {
+      "size": 6601561,
+      "hash": "f1c51664f9ceb5327d9b90fb269fd9d134a33240e0f4f17061a03349dbcdd4fa"
+    },
+    "static/view-16-thumb-606bf4909339eafe.jpg": {
+      "size": 36918,
+      "hash": "606bf4909339eafe1a0b5107b551e771bdb260d41fe89185a432c5dba972d605"
+    },
+    "static/view-17-b637b28f2f7edea7.jpg": {
+      "size": 6633689,
+      "hash": "b637b28f2f7edea7c2f1a76177efffc38b41143258c4578a52e2cb7653448fdc"
+    },
+    "static/view-17-thumb-69056e76c26b7946.jpg": {
+      "size": 36219,
+      "hash": "69056e76c26b79460c6a6d81fa68ea8826121c24a03ac17e685c9c7e263a93e7"
+    },
+    "static/view-18-b090871fc3a4f84f.jpg": {
+      "size": 6325206,
+      "hash": "b090871fc3a4f84f38e3e558019dde63c7739b29aa993037253b297e4e74902e"
+    },
+    "static/view-18-thumb-ab1d74b523e41027.jpg": {
+      "size": 36765,
+      "hash": "ab1d74b523e410277457383b63799524c4a49200644c3ef3440ea2fb39f54a2b"
+    },
+    "static/view-19-c41a92c2b7aee316.jpg": {
+      "size": 3550961,
+      "hash": "c41a92c2b7aee316e69a1f9e1451658951d53253b2a5f2891baabdd5a042125c"
+    },
+    "static/view-19-thumb-e614c7b52217389c.jpg": {
+      "size": 22831,
+      "hash": "e614c7b52217389ce31c87c913e5201df282a826af0efeb2db62aaa7e0fd3298"
+    },
+    "static/view-20-f922b54794dcd260.jpg": {
+      "size": 5065477,
+      "hash": "f922b54794dcd26062d57c94a64f9ea778be55f128a070a1ada0fb203c378745"
+    },
+    "static/view-20-thumb-06295139d844d1e4.jpg": {
+      "size": 33142,
+      "hash": "06295139d844d1e4a8406e4ce069dcf42ede48839fcfcff6a2fbfb90f17bd979"
+    },
+    "static/view-21-bd2a71fdb28bbedd.jpg": {
+      "size": 2967910,
+      "hash": "bd2a71fdb28bbedd69412843fe1bceb2e6eea0fa7ca1262f8bf56aeeba806506"
+    },
+    "static/view-21-thumb-ade85980c9f3bb8b.jpg": {
+      "size": 25248,
+      "hash": "ade85980c9f3bb8bfe60995873366772e078a17997fef8ca8680a0d5b4c762b3"
+    },
+    "static/view-22-ef91f8d9fce74880.jpg": {
+      "size": 4889630,
+      "hash": "ef91f8d9fce74880b078d8f5ce2fe8dbaf237ae27802f3f61f94c092f691eefb"
+    },
+    "static/view-22-thumb-752fe46f59aa99b7.jpg": {
+      "size": 34766,
+      "hash": "752fe46f59aa99b7d739580868af8e1a07413a610538313c5c10bd4db020629b"
+    },
+    "static/view-23-c672491f41501a95.jpg": {
+      "size": 3464585,
+      "hash": "c672491f41501a950af127c38352f68422389ad8655f4ab1828db704015c7dce"
+    },
+    "static/view-23-thumb-7d71350e175a7f57.jpg": {
+      "size": 27054,
+      "hash": "7d71350e175a7f571c97adaf069a6a1a029f79d2f8202898042cb29c3425c018"
+    },
+    "static/view-24-906ade8db0a1aa03.jpg": {
+      "size": 4843712,
+      "hash": "906ade8db0a1aa038d071dc1d77ab2de831b25590ff3028ef399a87c5b423be4"
+    },
+    "static/view-24-thumb-73f47eb73678efbb.jpg": {
+      "size": 34542,
+      "hash": "73f47eb73678efbbe539fb506df9449b5287c3d40d1447be0620670dae9c10ff"
+    },
+    "static/view-25-1a3164250fd4099f.jpg": {
+      "size": 5503314,
+      "hash": "1a3164250fd4099fc5775fd12dcebf4ea7656483517b4f521e43efe19feacac5"
+    },
+    "static/view-25-thumb-f69b8246b3760896.jpg": {
+      "size": 36823,
+      "hash": "f69b8246b3760896e36fc8f070dccb543e92ac782a55f70e25cb8295e7f3fbb4"
+    },
+    "static/view-26-e34518a40fee8ad3.jpg": {
+      "size": 6339702,
+      "hash": "e34518a40fee8ad38d062a611ff9b36668e3cc2597fcb9ff1bc959f448d623ba"
+    },
+    "static/view-26-thumb-da60b278b92156de.jpg": {
+      "size": 39932,
+      "hash": "da60b278b92156def37142a78fc3e9ac0e4db1a886f0e6f57f0cdea1a0a1bd6d"
+    },
+    "static/tour-2e214907d50183a2.mp4": {
+      "size": 11531279,
+      "hash": "2e214907d50183a24802d4e7010d54c137cbff69b156ec77d43e24deee7143bc"
+    },
+    "static/arrival-71d280eeede9d094.webp": {
+      "size": 441666,
+      "hash": "71d280eeede9d094b7ba3a10594f64785667d7fbacb6ddb3283b6c24a44ce786"
+    }
+  }
+}

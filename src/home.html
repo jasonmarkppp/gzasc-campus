@@ -1,0 +1,61 @@
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+ <symbol id="solo-home" viewBox="0 0 32 30"><path d="M1.5 11 16 3l14.5 8zm0 15h29M5 15v7m7-7v7m8-7v7m7-7v7" stroke-width="2.25"/></symbol>
+ <symbol id="solo-bike" viewBox="0 0 40 32"><g stroke-width="2.15"><circle cx="8" cy="21" r="6.8"/><circle cx="32" cy="21" r="6.8"/><path d="m8 21 7-12h12l-7.6 12H8Zm5-15 6.4 15M10 6h6m16 15-6.3-17h-4.5"/></g></symbol>
+ <symbol id="solo-flag" viewBox="0 0 32 32"><path stroke-width="2.5" d="M5 29V4c8-6 13 6 22 1v14c-8 5-15-7-22-1"/></symbol>
+ <symbol id="solo-id" viewBox="0 0 36 30"><g stroke-width="2"><rect x="2" y="4.5" width="32" height="21" rx="3.6"/><circle cx="11.5" cy="12" r="3"/><path d="M6.5 20c.4-6.6 9.5-6.6 10 0m5-8H29m-7.5 5H29"/></g></symbol>
+ <symbol id="solo-redo" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7"/></symbol>
+ <symbol id="solo-gal" viewBox="0 0 28 24"><rect x="1.5" y="2" width="25" height="20" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m2 19 7-6 4 3 7-7 6 6"/></symbol>
+ <symbol id="solo-movie" viewBox="0 0 28 24"><rect x="1.5" y="2" width="25" height="20" rx="3"/><path d="M11 8v8l7-4z"/></symbol>
+ <symbol id="solo-sprint" viewBox="0 0 24 24"><path d="m4 12 8-8 8 8M4 20l8-8 8 8" stroke-width="2.4"/></symbol>
+</svg>
+<section id="arrival" aria-labelledby="homeTitle">
+ <img id="arrivalArt" alt="" src="__SPLASH__" draggable="false" fetchpriority="high">
+ <div id="arrivalShade"></div>
+ <div class="topSolo">
+  <div class="schoolMark"><svg><use href="#solo-home"/></svg>广州应用科技学院<span>肇庆校区</span></div>
+  <div class="homeTools"><button id="homeGallery" aria-label="4K 图册"><svg><use href="#solo-gal"/></svg><span>4K 图册</span></button><button id="homeMovie" aria-label="看短片"><svg><use href="#solo-movie"/></svg><span>看短片</span></button></div>
+ </div>
+ <div class="arrivalPanel">
+  <h1 id="homeTitle">校园漫游</h1>
+  <div id="gameChoices" role="group" aria-label="单人模式">
+   <button data-play="free" class="selected"><svg class="choiceIcon"><use href="#s-walk"/></svg><span><strong>自由漫游</strong><small>从东校门出发，收集 8 枚印章</small></span><svg class="choiceChevron"><use href="#s-next"/></svg></button>
+   <button data-play="ride"><svg class="choiceIcon"><use href="#solo-bike"/></svg><span><strong>早八抢单车</strong><small>骑车穿过校园，赶在铃响前到课</small></span><svg class="choiceChevron"><use href="#s-next"/></svg></button>
+   <button data-play="welcome"><svg class="choiceIcon"><use href="#solo-id"/></svg><span><strong>新生报到</strong><small>领校园卡，逛图书馆，找宿舍</small></span><svg class="choiceChevron"><use href="#s-next"/></svg></button>
+   <button data-play="flags"><svg class="choiceIcon"><use href="#solo-flag"/></svg><span><strong>操场夺旗</strong><small>与电脑对手争夺三面旗帜</small></span><svg class="choiceChevron"><use href="#s-next"/></svg></button>
+  </div>
+ </div>
+ <div class="quickStops" role="group" aria-label="快速到达"><svg><use href="#s-pin"/></svg><button data-visit="01">东校门</button><button data-visit="31">学思苑 H</button><button data-visit="09">图书馆</button><button id="homeLook">更多地点</button></div>
+ <div id="prep" hidden>
+   <div class="loadingBox"><strong id="launchLabel">自由漫游</strong><span id="launchStatus" role="status">正在准备校园</span><div id="readyTrack"><i></i></div><button id="cancelLaunch">返回菜单</button></div>
+ </div>
+</section>
+<dialog id="soloDialog" aria-labelledby="briefTitle">
+ <div class="dialogArt"><span id="briefIcon"><svg><use href="#solo-bike"/></svg></span><button id="briefClose" aria-label="关闭"><svg><use href="#s-x"/></svg></button></div>
+ <div class="briefBody">
+  <h2 id="briefTitle"></h2>
+  <p id="briefNote"></p>
+  <div id="briefRoute"></div>
+  <div id="dormChoice" role="group" aria-label="选择宿舍" hidden>
+   <button data-dorm="31" aria-pressed="true">学思苑 H · 西区</button><button data-dorm="11" aria-pressed="false">学思苑 A · 东区</button>
+  </div>
+  <div id="squadChoice" role="group" aria-label="选择夺旗赛制" hidden>
+   <button data-squad="no" aria-pressed="true">1 对 1 · 单挑</button><button data-squad="yes" aria-pressed="false">3 对 3 · 电脑队友</button>
+  </div>
+  <p id="briefBest" hidden></p>
+  <div class="briefActions"><button id="briefBack">返回</button><button id="briefStart" autofocus>出发</button></div>
+ </div>
+</dialog>
+<dialog id="scoreSheet" aria-labelledby="resultTitle" tabindex="-1">
+ <div id="resultArt"></div>
+ <div class="briefBody">
+  <div id="resultMode"></div><h2 id="resultTitle"></h2>
+  <strong id="resultScore"></strong>
+  <div id="splits"></div><p id="resultMessage"></p>
+  <div class="briefActions">
+   <button id="scoreMenu">主菜单</button>
+   <button id="saveScore"><svg><use href="#s-save"/></svg>存成绩卡</button>
+   <button id="playAgain">再来一次</button>
+  </div>
+  <p id="saveMessage" role="status" hidden></p>
+ </div>
+</dialog>

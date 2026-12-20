@@ -1,0 +1,31 @@
+{
+  "name": "gzasc-campus",
+  "version": "2.0.0",
+  "description": "广州应用科技学院肇庆校区 · 单人校园漫游与 4K 图册",
+  "repository": "github:jasonmarkppp/gzasc-campus",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "assets": "node scripts/import-assets.cjs",
+    "test": "node --test tests/content.test.mjs tests/catalog.test.mjs tests/import.test.mjs",
+    "test:full": "npm test && node --test tests/solo.test.mjs",
+    "web": "node build.cjs --web",
+    "build": "node build.cjs",
+    "preview": "node preview.cjs",
+    "verify": "node verify.cjs",
+    "package": "npm run verify && node scripts/package.cjs",
+    "model:check": "node scripts/pack-model.cjs"
+  },
+  "dependencies": {
+    "meshoptimizer": "1.3.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "sharp": "0.35.6",
+    "yauzl": "3.4.0",
+    "yazl": "3.3.1"
+  }
+}
