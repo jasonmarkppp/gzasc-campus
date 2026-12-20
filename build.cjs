@@ -16,7 +16,8 @@ function store(name,buffer){
  byName.set(name,{size:buffer.length,hash:sha(buffer)});
 }
 const dataURL=(name,mime)=>'data:'+mime+';base64,'+files(name).toString('base64');
-const licenses=['node_modules/three/LICENSE','node_modules/meshoptimizer/LICENSE.md'].map(p=>read(path.join(base,p))).join('\n');
+// Both editions carry the project's MIT terms and all runtime dependency notices.
+const licenses=['LICENSE','node_modules/three/LICENSE','node_modules/meshoptimizer/LICENSE.md'].map(p=>read(path.join(base,p))).join('\n');
 function run(){
  fs.mkdirSync(path.join(dist,'static'),{recursive:true});fs.mkdirSync(out,{recursive:true});
  const js=bundle.buildSync({entryPoints:[path.join(source,'explore9.js')],bundle:true,write:false,platform:'browser',

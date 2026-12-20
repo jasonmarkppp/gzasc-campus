@@ -39,6 +39,10 @@ async function run(){
  const head=payload.subarray(0,firstBin).toString('utf8');
  const viewer=staticFile(build.viewer);
  assert(head.includes(viewer.toString()),'engine differs');
+ for(const notice of ['LICENSE','node_modules/three/LICENSE','node_modules/meshoptimizer/LICENSE.md']){
+   const terms=fs.readFileSync(path.join(root,notice),'utf8').trim();
+   assert(terms && viewer.toString('utf8').includes(terms),'Missing license: '+notice);
+ }
  assert(html.includes('src="'+build.viewer+'"'));
  const jshead=s=>s.slice(s.lastIndexOf('<script>')+8,s.lastIndexOf('</script>'));
  new vm.Script(jshead(html));new vm.Script(jshead(head));new vm.Script(viewer.toString());

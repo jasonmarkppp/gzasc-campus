@@ -21,6 +21,11 @@
 *.hdr
 *.log
 
+# Public README screenshots and the two community codes only
+!/docs/screenshots/*.jpg
+!/docs/community/qq-group.png
+!/docs/community/alipay.jpg
+
 # Machine settings and credentials
 .env*
 .npmrc

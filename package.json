@@ -1,10 +1,10 @@
 {
   "name": "gzasc-campus",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "广州应用科技学院肇庆校区 · 单人校园漫游与 4K 图册",
   "repository": "github:jasonmarkppp/gzasc-campus",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "engines": { "node": ">=22.12.0" },
   "scripts": {
